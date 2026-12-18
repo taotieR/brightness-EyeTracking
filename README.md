@@ -1,7 +1,7 @@
 # brightness-EyeTracking
 A Python-based experimental demonstration of visual perception using PsychoPy, featuring stimulus randomisation, coordinate transformation, and eye-tracking event marking.
 
-**Zurui Zhang** | Experimental psychology & Python
+Experimental psychology & Python
 
 When a stimulus moves slightly between trials, its screen coordinates change too.
 How can we tell whether a gaze point still falls inside it? This small demo
